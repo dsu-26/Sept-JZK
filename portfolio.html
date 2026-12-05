@@ -102,6 +102,7 @@
             flex-wrap: wrap;
             justify-content: space-between;
             gap: 16px;
+            background-color: #b6afd1;
         }
     
         .page-container {
@@ -215,6 +216,31 @@
         flex-direction: column;
       }
     }
+    .sidebarbutton{
+        font-size: 21px;
+        margin: auto;
+        padding: 10px;
+        font-family: 'LucidaSans-Typewriter'; font-weight: bold;
+        background-color: transparent;
+        border: none;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        position: center;
+        cursor: pointer;
+    }
+    .sidebarbuttoncontainer{
+        display: flex;
+        align-content: center;
+        text-align: center;
+        object-fit: cover;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 16px;
+        color: #7D7CA0;
+    }
+
         </style>
     </head>
     <body>
@@ -234,7 +260,16 @@
     <!-- Flex Item 1 -->
     <div class="sidebar-box">
       <!-- <span class="label">Sidebar</span> -->
-     <div><button> portfolio</button></div>
+     <div class="sidebarbuttoncontainer">
+        <button class="sidebarbutton"><a href="./portfolio.html">Portfolio</a></button>
+     </div>
+      <div class="sidebarbuttoncontainer">
+        <button class="sidebarbutton"><a href="./servantoftwomasters.html">Servant of Two Masters</a></button> 
+     </div>
+     
+     <div class="sidebarbuttoncontainer">
+        <button class="sidebarbutton"><a href="./portfolio-archive.html">Archive</a></button>
+     </div>
     </div>
 
     <!-- Flex Item 2 (Also a Nested Flex Container) -->
