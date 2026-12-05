@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+        <style>
+            body {
+                font-family: 'LucidaSans-Typewriter';
+                margin: 0px;
+                font-size: 24px;
+                background-color: #cfc8eb;
+                color: #0d042b;
+            }
+            header{
+                display: flex;
+                justify-content: space-between;
+                align-items: start;
+            }
+            .siteheader{
+                position: relative;
+                float: center;
+            }
+             .navcontainer{
+                display: flex;
+                width: auto;
+                height: auto;
+                background-color: #c3bbe2;
+                padding: 10px;
+                }
+                .buttoncontainer{
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    gap: 1rem;
+                }
+                .button {
+                        background-color: #c3bbe2;
+                        border: none;
+                        color: rgb(137, 118, 135);
+                        text-align: justify;
+                        text-decoration: none;
+                        display: inline-block;
+                        position: center;
+                        font-size: 16px;
+                        cursor: pointer;
+                        
+                    }
+                a:link {
+                        color: rgb(96, 0, 128);
+                        background-color: transparent;
+                        text-decoration: none;
+                        }
+                a:visited {
+                color: rgb(98, 14, 88);
+                background-color: transparent;
+            text-decoration: none;
+                }
+
+                a:hover {
+                color: rgb(32, 26, 32);
+                background-color: transparent;
+                text-decoration: underline;
+                }
+
+                a:active {
+                color: rgb(255, 196, 0);
+                background-color: transparent;
+                text-decoration: underline;
+                }
+            
+        .TOC{
+            position: center;
+            text-align: center;
+            gap: 16px;
+        }
+        .button-toc{
+            align-content: center;
+            text-align: center;
+            background-color: #b6afd1;
+            box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+            gap: 16px;
+            padding: 30px; 
+            size: 275px 87px;
+            border-radius: 65px;
+            border: none;
+            justify-self: center;
+            cursor: pointer;
+                    display: inline-flex;
+                    margin: 0 auto;
+                    max-width: 100%;
+                    overflow: hidden;
+                    white-space: nowrap;
+                    word-break: keep-all;
+        }
+        .buttoncontainer{
+            align-content: center;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 16px;
+        }
+    
+        .page-container {
+            display: flex;
+            flex-direction: column;
+            column-count: 2;
+            align-items: center;
+            margin-top: 20px;
+        }
+        .portfolio-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 20px;
+        }
+        .image-container {
+            margin-bottom: 20px;
+        }
+        .description-container {
+            text-align: center;
+        }
+        .portfolio-container-poster {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 20px;
+        }
+        /* 1. OUTER FLEX CONTAINER (Row layout) */
+    .outer-container {
+      display: flex;
+      gap: 1rem;
+   /*    background-color: #dbeafe; 
+      border: 2px solid #3b82f6; */
+      padding: 1rem;
+      border-radius: 8px;
+      max-width: 1000px;
+      margin: 0 auto;
+      margin-top: 2rem;
+    }
+
+    /* Standard Flex Item (Left Side) */
+    .sidebar-box {
+      flex: 1; /* Takes up 1 part of the space */
+      background-color: #BBBBE5; /* Light purple */
+      /* border: 2px solid #f59e0b; */
+      padding: 1.5rem;
+      /* border-radius: 6px; */
+    }
+
+    /* 2. NESTED FLEX CONTAINER (Right Side - Column layout) */
+    /* This element is BOTH a flex item (inside .outer-container) 
+       AND a flex container (for the boxes inside it) */
+    .nested-container {
+      flex: 4   ; /* Takes up 3 parts of the space (thrice as wide as sidebar) */
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      /* background-color: #d1fae5; Light Green */
+      border: 2px solid #0E042D;
+      padding: 1.5rem;
+      border-radius: 6px;
+      font-size: 3rem;
+    }
+
+    /* 3. DEEPLY NESTED FLEX CONTAINER (Bottom of Right Side - Row layout) */
+    .nested-row {
+      display: flex;
+      gap: 1rem;
+      /* background-color: #e9d5ff;  Light Purple 
+      border: 2px solid #a855f7; */
+      padding: 1rem;
+      border-radius: 6px;
+    }
+
+    /* Inner-most Flex Items */
+    .inner-box {
+      flex: 1; /* box left takes up 1 part and the other three */
+      background-color: #C5C5EB; /* Light Pink/Red */
+      /* border: 2px solid #f43f5e; */
+      padding: 1rem;
+      border-radius: 4px;
+      text-align: center;
+      font-weight: 600;
+      font-size: 1.25rem;
+    }
+
+    .label {
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+    .project-label {
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.5rem;
+      display: block;
+      text-align: center;
+    }
+    .feature img {
+        width: 100%;
+    }
+
+    /* Stack outer container vertically on small screens */
+    @media (max-width: 650px) {
+      .outer-container {
+        flex-direction: column;
+      }
+    }
+        </style>
+    </head>
+    <body>
+        <header>
+    <img src="https://cdn.myportfolio.com/a97ee89c-75dc-4c11-8d6e-9b02929a2360/e67eaebe-404b-46de-ba94-3532a69f6eca_rwc_58x40x564x526x4096.png?h=30d62f3183e7b16d9843dd1ed8a4e542" width="150px" margin="0 auto" padding="0" height="140px" alt="Zerozx's Designs">
+        <div class="navcontainer">
+            <div class="buttoncontainer">
+                <button class="button"><a href="https://zerozxdesigns.myportfolio.com">Website</a></button>
+               <button class="button"><a href="./Basic-Build.html">Basic Build</a></button>
+               <button class="button"><a href="./css-demo.html">CSS Demo</a></button>
+        </div> </div>
+    </header>
+    <div class="page-container">
+        <!-- Outer Flex Container -->
+  <div class="outer-container">
+    
+    <!-- Flex Item 1 -->
+    <div class="sidebar-box">
+      <!-- <span class="label">Sidebar</span> -->
+     <div><button> portfolio</button></div>
+    </div>
+
+    <!-- Flex Item 2 (Also a Nested Flex Container) -->
+    <div class="nested-container">
+      <span class="project-label" style="font-size: large;" style="text-align: center;">Servant of Two Masters</span>
+
+      <!-- Nested Flex Item A 
+      <div class="inner-box">
+        Nested Item A (Pink)
+      </div> -->
+<card 1>
+      <!-- Portfolio cards Nested Flex Item B (Also a Row Flex Container) -->
+      <div class="nested-row">
+        <div class="inner-box">
+            <div class="label">Servant of Two Masters: Poster</div>
+            <p>Click to see more of the show. </p>
+        </div>
+        <div class="portfolio-container-poster">
+            <div class="image-container">
+                <!-- make image clickable -->
+                 <a href="projects/theatre/servantoftwomasters.html">
+                    <!-- Image for the project -->
+                    <img src="Projects/Theatre/servantoftwomasters/Servant of two masters poster_print_ 10-5-26.png" alt="servantposter" height="500">
+                </a>
+            </div>
+                <div class="description-container">
+                    <!-- Description for the project -->
+                </div>
+        </div>
+        </div>
+        </card>
+
+            <!-- Page container for portfolio page content goes here -->
+            <!-- Image container -->
+            <!-- Description container -->
+            <!-- Button for each project -->
+            <!-- All projects should have a button to view the project in a new tab -->
+            <!-- Archive portfolio page should have a button to view the project in a new tab -->
+
+       <card 2>
+     <!-- Portfolio cards Nested Flex Item B (Also a Row Flex Container) -->
+      <div class="nested-row">
+        <div class="inner-box">
+            <div class="label"> 
+                Holly the Empress
+            </div>
+           <p>Holly was our sound designer for the Macbeth. For our shows we do headshots and in this shoot we had serval people choose to pose with swords. </p>
+        </div>
+        <div class="portfolio-container">
+            <div class="image-container">
+                <img src="./Images/Holly_The Empress-at-2026-03-09T19_55_50.680Z-pinned.png" alt="Holly the Empress" width= 324">
+            </div>
+        </div>
+      </div>
+      </card>
+
+      <card 3>
+      <div class="nested-row">
+      <div class="inner-box">
+            <div class="label">Servant of Two Masters: Poster</div>
+            <p>Our Photography 3 class went out to practice our outdoor photography skills. </p>
+        </div>
+         <div class="description-container">
+                    <!-- Description for the project -->
+                </div>
+        <div class="portfolio-container">
+            <div class="image-container">
+                <!-- Image for the project -->
+                <img src="Images/HunterDimick Outside Portrait.jpeg" alt="Hunter Dimick Outside Portrait" height="500">
+            </div>
+        </div>
+      </div>
+      </card>
+
+
+
+
+            </div>
+      </div>
+    </body>
+</html>
