@@ -108,15 +108,18 @@
         .page-container {
             display: flex;
             flex-direction: column;
-            column-count: 2;
-            align-items: center;
+            /* column-count: 2; */
+            align-items: stretch;
             margin-top: 20px;
+            size: auto;
+            padding: 1rem;
         }
         .portfolio-container {
             display: flex;
             flex-direction: column;
             align-items: center;
             margin-top: 20px;
+            flex: 2;
         }
         .image-container {
             margin-bottom: 20px;
@@ -138,7 +141,7 @@
       border: 2px solid #3b82f6; */
       padding: 1rem;
       border-radius: 8px;
-      max-width: 1000px;
+      max-width: auto;
       margin: 0 auto;
       margin-top: 2rem;
     }
@@ -274,7 +277,7 @@
 
     <!-- Flex Item 2 (Also a Nested Flex Container) -->
     <div class="nested-container">
-      <span class="project-label" style="font-size: large;" style="text-align: center;">Servant of Two Masters</span>
+      <span class="project-label" style="font-size: 3rem;" style="text-align: center;">Portfolio</span>
 
       <!-- Nested Flex Item A 
       <div class="inner-box">
@@ -283,11 +286,11 @@
 <card 1>
       <!-- Portfolio cards Nested Flex Item B (Also a Row Flex Container) -->
       <div class="nested-row">
-        <div class="inner-box">
+        <div class="inner-box" style="flex: 1rem;"> 
             <div class="label">Servant of Two Masters: Poster</div>
             <p>Click to see more of the show. </p>
         </div>
-        <div class="portfolio-container-poster">
+        <div class="portfolio-container-poster" style="flex: 2;">
             <div class="image-container">
                 <!-- make image clickable -->
                  <a href="Projects/Theatre/servantoftwomasters/servantoftwomasters.html">
@@ -318,7 +321,7 @@
             </div>
            <p>With Mad Arts theatre I had the opportunity to market for our community theatre, I worked with local businesses to promote the show. Click to view more </p>
         </div>
-        <div class="portfolio-container">
+        <div class="portfolio-container" style="flex: 2;">
             <div class="image-container">
                 <img src="./Images/DearlyDeparted.jpg" alt="Dearly Departed" width= 324">
             </div>
@@ -336,7 +339,7 @@
             </div>
            <p>Holly was our sound designer for the Macbeth. For our shows we do headshots and in this shoot we had serval people choose to pose with swords. </p>
         </div>
-        <div class="portfolio-container">
+        <div class="portfolio-container" style="flex: 2;">
             <div class="image-container">
                 <img src="./Images/Holly_The Empress-at-2026-03-09T19_55_50.680Z-pinned.png" alt="Holly the Empress" width= 324">
             </div>
@@ -354,7 +357,7 @@
          <div class="description-container">
                     <!-- Description for the project -->
                 </div>
-        <div class="portfolio-container">
+        <div class="portfolio-container" style="flex: 2;">
             <div class="image-container">
                 <!-- Image for the project -->
                 <img src="Images/HunterDimick Outside Portrait.jpeg" alt="Hunter Dimick Outside Portrait" height="500">
