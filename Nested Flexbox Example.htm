@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nested Flexbox Example</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #f3f4f6;
+      padding: 2rem;
+      color: #1f2937;
+    }
+
+    /* 1. OUTER FLEX CONTAINER (Row layout) */
+    .outer-container {
+      display: flex;
+      gap: 1.5rem;
+      background-color: #dbeafe; /* Light Blue */
+      border: 2px solid #3b82f6;
+      padding: 1.5rem;
+      border-radius: 8px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    /* Standard Flex Item (Left Side) */
+    .sidebar-box {
+      flex: 1; /* Takes up 1 part of the space */
+      background-color: #fde68a; /* Light Yellow */
+      border: 2px solid #f59e0b;
+      padding: 1.5rem;
+      border-radius: 6px;
+    }
+
+    /* 2. NESTED FLEX CONTAINER (Right Side - Column layout) */
+    /* This element is BOTH a flex item (inside .outer-container) 
+       AND a flex container (for the boxes inside it) */
+    .nested-container {
+      flex: 2; /* Takes up 2 parts of the space (twice as wide as sidebar) */
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      background-color: #d1fae5; /* Light Green */
+      border: 2px solid #10b981;
+      padding: 1.5rem;
+      border-radius: 6px;
+    }
+
+    /* 3. DEEPLY NESTED FLEX CONTAINER (Bottom of Right Side - Row layout) */
+    .nested-row {
+      display: flex;
+      gap: 1rem;
+      background-color: #e9d5ff; /* Light Purple */
+      border: 2px solid #a855f7;
+      padding: 1rem;
+      border-radius: 6px;
+    }
+
+    /* Inner-most Flex Items */
+    .inner-box {
+      flex: 1;
+      background-color: #fecdd3; /* Light Pink/Red */
+      border: 2px solid #f43f5e;
+      padding: 1rem;
+      border-radius: 4px;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    .label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+    .feature img {
+        width: 100%;
+    }
+
+    /* Stack outer container vertically on small screens */
+    @media (max-width: 650px) {
+      .outer-container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Outer Flex Container -->
+  <div class="outer-container">
+    
+    <!-- Flex Item 1 -->
+    <div class="sidebar-box">
+      <span class="label">Sidebar (Yellow)</span>
+      <p>I am a standard flex item inside the blue outer container.</p>
+    </div>
+
+    <!-- Flex Item 2 (Also a Nested Flex Container) -->
+    <div class="nested-container">
+      <span class="label">Project Name (Green)</span>
+      <p>I am a flex item inside the blue box, AND a column flex container for the boxes below me.</p>
+
+      <!-- Nested Flex Item A 
+      <div class="inner-box">
+        Nested Item A (Pink)
+      </div> -->
+
+      <!-- Portfolio cards Nested Flex Item B (Also a Row Flex Container) -->
+      <div class="nested-row">
+        <div class="inner-box">Description</div>
+        <div class="inner-box feature"><img src="Nested%20Flexbox%20Example_files/servant_2co5.png"></div>
+      </div>
+      <!-- Portfolio cards Nested Flex Item B (Also a Row Flex Container) -->
+      <div class="nested-row">
+        <div class="inner-box">Description</div>
+        <div class="inner-box feature"><img src="Nested%20Flexbox%20Example_files/apple-mosaic_2co5.png"></div>
+      </div>
+      <!-- Portfolio cards Nested Flex Item B (Also a Row Flex Container) -->
+      <div class="nested-row">
+        <div class="inner-box">Description</div>
+        <div class="inner-box feature"><img src="Nested%20Flexbox%20Example_files/bananas-margin_2co5.png"></div>
+      </div>
+      <!-- Portfolio cards Nested Flex Item B (Also a Row Flex Container) -->
+      <div class="nested-row">
+        <div class="inner-box">Description</div>
+        <div class="inner-box feature"><img src="Nested%20Flexbox%20Example_files/servant_2co5.png"></div>
+      </div>
+
+
+
+    </div>
+
+  </div>
+
+
+</body></html>
