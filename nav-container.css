@@ -1,0 +1,64 @@
+ body {
+                font-family: 'LucidaSans-Typewriter';
+                margin: 0px;
+                font-size: 24px;
+                background-color: #cfc8eb;
+                color: #0d042b;
+            }
+            header{
+                display: flex;
+                justify-content: space-between;
+                align-items: start;
+            }
+            .siteheader{
+                position: relative;
+                float: center;
+            }
+             .navcontainer{
+                display: flex;
+                width: 25rem;
+                height: 4rem;
+                background-color: #c3bbe2;
+                padding: 10px;
+                }
+                .buttoncontainer{
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    gap: 1rem;
+                }
+                .button {
+                        background-color: #c3bbe2;
+                        border: none;
+                        color: rgb(137, 118, 135);
+                        text-align: justify;
+                        text-decoration: none;
+                        display: inline-block;
+                        position: center;
+                        font-size: 16px;
+                        cursor: pointer;
+                        
+                    }
+                a:link {
+                        color: rgb(96, 0, 128);
+                        background-color: transparent;
+                        text-decoration: none;
+                        }
+                a:visited {
+                color: rgb(98, 14, 88);
+                background-color: transparent;
+            text-decoration: none;
+                }
+
+                a:hover {
+                color: rgb(32, 26, 32);
+                background-color: transparent;
+                text-decoration: underline;
+                
+                }
+
+                a:active {
+                color: rgb(0, 153, 255);
+                background-color: transparent;
+                text-decoration: underline;
+                }
