@@ -1,0 +1,209 @@
+         
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <title>Dearly Departed</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="nav-container" href="nav-container.css">
+        <link rel="stylePortfolio" href="stylePortfolio.css">
+
+    <style>
+        body{
+            font-family: 'LucidaSans-Typewriter';
+            margin: 0px;
+            font-size: 24px;
+            background-color: #cfc8eb;
+            color: #0d042b;
+        }
+        .TOC{
+        position: center;
+        text-align: center;
+        gap: 16px;
+    }
+    .button-toc{
+        align-content: center;
+        text-align: center;
+        background-color: #b6afd1;
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+        gap: 16px;
+        padding: 30px; 
+        size: 275px 87px;
+        border-radius: 65px;
+        border: none;
+        justify-self: center;
+        cursor: pointer;
+                display: inline-flex;
+                margin: 0 auto;
+                max-width: 100%;
+                overflow: hidden;
+                white-space: nowrap;
+                word-break: keep-all;
+    }
+    .buttoncontainer{
+        align-content: center;
+        text-align: center;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 16px;
+    }
+    .page-container {
+        display: flex;
+        flex-direction: column;
+        column-count: 2;
+        align-items: center;
+        margin-top: 20px;
+    }
+    .portfolio-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 20px;
+    }
+    .image-container {
+        margin-bottom: 20px;
+    }
+    .description-container {
+        text-align: center;
+    }
+    .portfolio-container-poster {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 20px;
+    }
+        /* 1. OUTER FLEX CONTAINER (Row layout) */
+    .outer-container {
+        display: flex;
+        gap: 1rem;
+    /* background-color: #dbeafe; 
+        border: 2px solid #3b82f6; */
+        padding: 1rem;
+        border-radius: 8px;
+        max-width: 1000px;
+        margin: 0 auto;
+        margin-top: 2rem;
+    }
+
+    /* Standard Flex Item (Left Side) */
+    .sidebar-box {
+        flex: 1; /* Takes up 1 part of the space */
+        background-color: #BBBBE5; /* Light purple */
+        /* border: 2px solid #f59e0b; */
+        padding: 1.5rem;
+        /* border-radius: 6px; */
+    }
+
+    /* 2. NESTED FLEX CONTAINER (Right Side - Column layout) */
+    /* This element is BOTH a flex item (inside .outer-container) 
+        AND a flex container (for the boxes inside it) */
+    .nested-container {
+        flex: 4   ; /* Takes up 3 parts of the space (thrice as wide as sidebar) */
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        /* background-color: #d1fae5; Light Green */
+        border: 2px solid #0E042D;
+        padding: 1.5rem;
+        border-radius: 6px;
+        font-size: 3rem;
+    }
+
+    /* 3. DEEPLY NESTED FLEX CONTAINER (Bottom of Right Side - Row layout) */
+    .nested-row {
+        display: flex;
+        gap: 1rem;
+        /* background-color: #e9d5ff;  Light Purple 
+        border: 2px solid #a855f7; */
+        padding: 1rem;
+        border-radius: 6px;
+    }
+    /* Inner-most Flex Items */
+    .inner-box {
+        flex: 1; /* box left takes up 1 part and the other three */
+        background-color: #C5C5EB; /* Light Pink/Red */
+        /* border: 2px solid #f43f5e; */
+        padding: 1rem;
+        border-radius: 4px;
+        text-align: center;
+        font-weight: 600;
+        font-size: 1.25rem;
+    }
+
+    .label {
+        font-size: 1.25rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-bottom: 0.5rem;
+        display: block;
+    }
+    .project-label {
+        font-size: 1.25rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-bottom: 0.5rem;
+        display: block;
+        text-align: center;
+    }
+    .feature img {
+        width: 100%;
+    }
+
+    /* Stack outer container vertically on small screens */
+    @media (max-width: 650px) {
+        .outer-container {
+        flex-direction: column;
+        }
+    }
+
+    .sidebarbutton{
+        font-size: 21px;
+        margin: auto;
+        padding: 10px;
+        font-family: 'LucidaSans-Typewriter'; font-weight: bold;
+        background-color: transparent;
+        border: none;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        position: center;
+        cursor: pointer;
+    }
+    .sidebarbuttoncontainer{
+        display: flex;
+        align-content: center;
+        text-align: center;
+        object-fit: cover;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 16px;
+        color: #7D7CA0;
+    }
+    </style>
+</head>
+ <body>
+    
+
+ <div class="sidebar-box">
+      <!-- <span class="label"> Sidebar </span> -->
+     <div class="sidebarbuttoncontainer">
+        <button class="sidebarbutton"><a href="C:\Users\jasan\iCloudDrive\Webdesignfall2026\Repos\Sept-JZK\portfolio.html">Portfolio</a></button>
+     </div>
+      <div class="sidebarbuttoncontainer">
+        <button class="sidebarbutton"><a href="C:\Users\jasan\iCloudDrive\Webdesignfall2026\Repos\Sept-JZK\Projects\Theatre\servantoftwomasters\servantoftwomasters.html">Servant of Two Masters</a></button> 
+     </div>
+          <div class="sidebarbuttoncontainer">
+        <button class="sidebarbutton"><a href="C:\Users\jasan\iCloudDrive\Webdesignfall2026\Repos\Sept-JZK\portfolio-archive.html">Archive</a></button>
+     <div class="sidebarbuttoncontainer">
+        <button class="sidebarbutton"><a href="C:\Users\jasan\iCloudDrive\Webdesignfall2026\Repos\Sept-JZK\portfolio-archive.html">Archive</a></button>
+        
+     </div>
+    </div>
+</div>
+ </body>
