@@ -45,12 +45,12 @@ body {
                         
                     }
                 a:link {
-                        color: rgb(96, 0, 128);
+                        color: #2A004D;
                         background-color: transparent;
                         text-decoration: none;
                         }
                 a:visited {
-                color: rgb(98, 14, 88);
+                color: rgba(41, 6, 36, 0.992);
                 background-color: transparent;
             text-decoration: none;
                 }
@@ -63,7 +63,7 @@ body {
                 }
 
                 a:active {
-                color: rgb(0, 153, 255);
+                color: rgb(51, 0, 255);
                 background-color: transparent;
                 text-decoration: underline;
                 }
